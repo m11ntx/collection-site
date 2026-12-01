@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 3986,
+    "products": 3998,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,27 +8,27 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3827,
+    "available": 3839,
     "unavailable": 159,
     "inventoryTracked": 0,
-    "withManufacturer": 2811
+    "withManufacturer": 2812
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1060,
+    "brasil": 1071,
     "europa": 1704,
     "nba": 160,
-    "resto-do-mundo": 250,
+    "resto-do-mundo": 251,
     "selecoes": 733,
     "unknown": 42
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1060,
+    "brasileirao": 1071,
     "bundesliga": 132,
     "eredivisie": 30,
     "la-liga": 429,
-    "libertadores": 123,
+    "libertadores": 124,
     "ligue-1": 118,
     "mls": 94,
     "premier-league": 577,
@@ -45,14 +45,14 @@
     "americas": 257,
     "asia": 43,
     "europa": 413,
-    "minas-gerais": 123,
+    "minas-gerais": 124,
     "nordeste": 93,
     "norte": 11,
     "oceania": 2,
-    "rio-de-janeiro": 388,
-    "sao-paulo": 318,
+    "rio-de-janeiro": 389,
+    "sao-paulo": 327,
     "sul": 127,
-    "unknown": 2193
+    "unknown": 2194
   },
   "byClub": {
     "ac-milan": 89,
@@ -114,7 +114,7 @@
     "coritiba": 2,
     "costa-rica": 1,
     "croacia": 8,
-    "cruzeiro": 64,
+    "cruzeiro": 65,
     "crystal-palace": 2,
     "curacao": 2,
     "dc-united": 2,
@@ -133,7 +133,7 @@
     "fc-porto": 9,
     "filipinas": 1,
     "fiorentina": 10,
-    "flamengo": 223,
+    "flamengo": 224,
     "fluminense": 60,
     "fortaleza": 5,
     "franca": 38,
@@ -185,7 +185,7 @@
     "olimpia": 4,
     "orlando-city": 2,
     "pais-de-gales": 2,
-    "palmeiras": 103,
+    "palmeiras": 112,
     "panama": 1,
     "paraguai": 2,
     "paris-saint-germain": 91,
@@ -229,7 +229,7 @@
     "turquia": 2,
     "ucrania": 1,
     "universidad-do-chile": 2,
-    "unknown": 250,
+    "unknown": 251,
     "uruguai": 9,
     "vasco-da-gama": 63,
     "vitoria": 7,
@@ -401,7 +401,7 @@
     "2024/25": 18,
     "2025": 24,
     "2025/26": 35,
-    "2026": 49,
+    "2026": 48,
     "2026/27": 26,
     "2027": 1,
     "21/20": 1,
@@ -410,9 +410,9 @@
     "24/15": 1,
     "24/25": 1518,
     "24/35": 1,
-    "25/26": 361,
-    "26/27": 805,
-    "27/28": 2,
+    "25/26": 362,
+    "26/27": 816,
+    "27/28": 3,
     "57/62": 1,
     "88/89": 1,
     "88/90": 1,
@@ -439,20 +439,20 @@
     "unknown": 250
   },
   "byCategory": {
-    "current": 429,
+    "current": 440,
     "manga-longa": 246,
     "retro": 780,
-    "unknown": 2531
+    "unknown": 2532
   },
   "byVersion": {
-    "fan": 1791,
-    "player": 448,
-    "unknown": 1747
+    "fan": 1797,
+    "player": 449,
+    "unknown": 1752
   },
   "byGender": {
     "kids": 264,
-    "men": 2779,
-    "unknown": 707,
+    "men": 2792,
+    "unknown": 706,
     "women": 236
   }
 }
