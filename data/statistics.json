@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4038,
+    "products": 4042,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,14 +8,14 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3877,
+    "available": 3881,
     "unavailable": 161,
     "inventoryTracked": 0,
     "withManufacturer": 2812
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1111,
+    "brasil": 1115,
     "europa": 1704,
     "nba": 160,
     "resto-do-mundo": 251,
@@ -24,7 +24,7 @@
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1111,
+    "brasileirao": 1115,
     "bundesliga": 132,
     "eredivisie": 30,
     "la-liga": 429,
@@ -50,7 +50,7 @@
     "norte": 11,
     "oceania": 2,
     "rio-de-janeiro": 389,
-    "sao-paulo": 367,
+    "sao-paulo": 371,
     "sul": 127,
     "unknown": 2194
   },
@@ -110,7 +110,7 @@
     "columbus-crew": 2,
     "como-1907": 3,
     "coreia-do-sul": 4,
-    "corinthians": 95,
+    "corinthians": 99,
     "coritiba": 2,
     "costa-rica": 1,
     "croacia": 8,
@@ -362,7 +362,7 @@
     "2008/2010": 1,
     "2009": 3,
     "2009/2010": 10,
-    "2010": 17,
+    "2010": 21,
     "2010/2011": 13,
     "2011": 4,
     "2011/12": 2,
@@ -441,17 +441,17 @@
   "byCategory": {
     "current": 480,
     "manga-longa": 246,
-    "retro": 780,
+    "retro": 784,
     "unknown": 2532
   },
   "byVersion": {
     "fan": 1807,
     "player": 449,
-    "unknown": 1782
+    "unknown": 1786
   },
   "byGender": {
     "kids": 264,
-    "men": 2832,
+    "men": 2836,
     "unknown": 706,
     "women": 236
   }
