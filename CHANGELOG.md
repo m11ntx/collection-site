@@ -1,5 +1,35 @@
 # CHANGELOG
 
+## CS-66 — Pedido no Telegram/admin agora linka pro produto exato
+
+Com várias camisas de título quase idêntico (variantes home/away,
+torcedor/jogador, com/sem patrocínio, manga longa/curta), o aviso no
+Telegram e a lista de pedidos no `/admin` mostravam só nome + tamanho — sem
+jeito de saber qual produto exato foi pedido quando o nome não bastava. O
+dado pra desambiguar (o `id`/slug do produto) já ia pro carrinho/pedido, só
+não aparecia em lugar nenhum.
+
+- `assets/js/catalog.js`: `data-qa-slug` no botão de quick-add (card) e
+  `data-slug` na caixa de pedido da página de produto -- `p.slug` agora
+  chega no `Cart.add()` dos dois fluxos (antes só `id`).
+- `assets/js/cart.js`: `slug` persistido no item do carrinho; já viaja
+  pro pedido via `payloadItems()` (spread existente, sem mudança ali).
+- `admin/edge-functions/create-order/index.ts`: cada linha do Telegram
+  ganha a URL do produto (`https://m11ntx.com/pages/jersey.html?slug=...`)
+  numa linha própria -- como URL crua, não como link Markdown `[texto](url)`,
+  de propósito: nome de produto pode trazer `[`/`]` (ex. "[PRÉ-VENDA] Camisa
+  ...") que quebrariam a sintaxe de link do Telegram.
+- `admin/index.html`: nome do item no pedido (e no carrinho/lead, mesmo
+  template) agora é um link pro produto, abre em nova aba.
+- Fallback pro `id` (`"source-x"` -> `"x"`) nos dois lugares -- pedidos já
+  salvos ANTES desta mudança (sem `slug` no item) também ficam linkáveis,
+  não só os novos.
+- `catalog.min.js`/`cart.min.js` regenerados.
+- **Pendência do usuário:** a Edge Function `create-order` é colada manualmente
+  no Supabase Dashboard (ou via `supabase functions deploy create-order
+  --no-verify-jwt`) -- o push neste repo sozinho NÃO atualiza o que está rodando
+  lá. Precisa reaplicar o arquivo atualizado pra o link aparecer no Telegram.
+
 ## CS-65 — "Novidades": carrossel automático das 10 camisas mais recentes
 
 Home ganha um terceiro carrossel, **antes** de "Destaques Brasil"/"Destaques

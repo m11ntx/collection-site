@@ -3,7 +3,16 @@
 **Read this first when resuming in a new session.** Captures where the front-end
 is, what exists, how to run it, and what comes next — so no context is lost.
 
-_Last updated: CS-65 — home gained a "Novidades" carousel (10 most recent
+_Last updated: CS-66 — Telegram order alerts and the /admin orders list now
+link each item to its exact product page (slug carried end-to-end from
+cart -> order -> create-order -> Telegram/admin), so two near-identically
+named jerseys (home/away, torcedor/jogador, with/without sponsor) are no
+longer indistinguishable from the notification alone. **User pending step:**
+the `create-order` Edge Function lives in Supabase (pasted via Dashboard or
+`supabase functions deploy`), NOT auto-deployed from this repo -- the
+updated `admin/edge-functions/create-order/index.ts` must be manually
+reapplied there before the Telegram link shows up. See `CHANGELOG.md` CS-66.
+Before that: CS-65 — home gained a "Novidades" carousel (10 most recent
 jerseys, sorted by `addedAt`, taken from `products.json`), placed right
 before "Destaques Brasil"/"Destaques em geral". Unlike those two (curated by
 hand in `featured.json` via `/admin`), this one is fully automatic and

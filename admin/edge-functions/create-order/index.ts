@@ -25,6 +25,17 @@ function money(v: unknown) {
   return "R$ " + n.toFixed(2).replace(".", ",");
 }
 
+// Link pro produto exato no catálogo -- sem isso, dois produtos com nome
+// quase idêntico (variantes home/away, torcedor/jogador, com/sem patrocínio
+// etc.) ficam indistinguíveis só pelo texto do pedido. `slug` vem do item
+// (storefront manda desde 2026-12); fallback pro `id` (ex. "source-x" ->
+// "x") cobre um pedido feito por um carrinho salvo ANTES dessa mudança.
+const SITE_URL = "https://m11ntx.com";
+function productUrl(it: any): string | null {
+  const slug = it.slug || String(it.id || "").replace(/^source-/, "");
+  return slug ? `${SITE_URL}/pages/jersey.html?slug=${encodeURIComponent(slug)}` : null;
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   if (req.method !== "POST") return json({ ok: false, error: "método inválido" }, 405);
@@ -79,7 +90,13 @@ Deno.serve(async (req) => {
       const unitShow = isBRL ? unit(it) : ((Number(it.priceCur) || 0) + (Number(it.feeCur) || 0));
       const p = it.perso && (it.perso.name || it.perso.number)
         ? ` | Perso: ${[it.perso.name, it.perso.number ? `nº ${it.perso.number}` : ""].filter(Boolean).join(" ")}${feeBRL ? ` (+${fmtC(feeShow)})` : ""}` : "";
-      return `• ${it.qty || 1}x ${it.name}${it.size ? ` (${it.size})` : ""}${p} — ${fmtC(unitShow)}`;
+      // URL crua (não como link markdown [texto](url)) de propósito: o nome
+      // do produto pode trazer colchetes (ex. "[PRÉ-VENDA] Camisa ...") que
+      // quebrariam a sintaxe de link do Markdown do Telegram. Uma URL simples
+      // na própria mensagem já vira link clicável sozinha.
+      const url = productUrl(it);
+      return `• ${it.qty || 1}x ${it.name}${it.size ? ` (${it.size})` : ""}${p} — ${fmtC(unitShow)}`
+        + (url ? `\n   🔗 ${url}` : "");
     });
     const totalShow = isBRL ? total : (Number(body.total_cur) || 0);
     const totalLine = `*Total:* ${fmtC(totalShow)}${isBRL ? "" : ` (${money(total)})`}`;

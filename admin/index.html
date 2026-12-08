@@ -1284,6 +1284,11 @@
     return [[c.address1,c.address2].filter(Boolean).join(", "), [c.city,c.state].filter(Boolean).join(" - "), c.postal, c.country].filter(Boolean).map(esc).join(", ");
   }
   function ordDoc(c){ const d=c.cpf||c.doc; return d ? `${c.cpf?"CPF":"Doc"} ${esc(d)}` : ""; }
+  function ordItemSlug(it){
+    // slug vem do item desde 2026-12; fallback pro id (ex. "source-x" -> "x")
+    // identifica pedidos salvos ANTES dessa mudança também.
+    return it.slug || String(it.id||"").replace(/^source-/,"");
+  }
   function ordItemLi(it){
     const fee = Number(it.persoFee)||0, base = Number(it.price)||0, unit = base+fee, qty = it.qty||1;
     const nm = it.perso && (it.perso.name||it.perso.number)
@@ -1291,7 +1296,14 @@
     const persoLine = nm
       ? `<div class="ord-perso">↳ Personalização: <b>${nm}</b>${fee?` <span class="perso">+${ordMoney(fee)}</span>`:""}</div>` : "";
     const sub = qty>1 ? ` <span class="muted">(${ordMoney(unit)} × ${qty} = ${ordMoney(unit*qty)})</span>` : "";
-    return `<li>${qty}x ${esc(it.name||"")}${it.size?` (${esc(it.size)})`:""} — ${ordMoney(unit)}${sub}${persoLine}</li>`;
+    // Nome vira link pro produto exato -- sem isso, duas variantes com nome
+    // quase igual (home/away, torcedor/jogador, com/sem patrocínio) ficam
+    // indistinguíveis só pelo texto do pedido.
+    const slug = ordItemSlug(it);
+    const nameHtml = slug
+      ? `<a href="../pages/jersey.html?slug=${encodeURIComponent(slug)}" target="_blank" rel="noopener">${esc(it.name||"")}</a>`
+      : esc(it.name||"");
+    return `<li>${qty}x ${nameHtml}${it.size?` (${esc(it.size)})`:""} — ${ordMoney(unit)}${sub}${persoLine}</li>`;
   }
   function waDigits(phone){ let d=String(phone||"").replace(/\D/g,""); if(d && d.indexOf("55")!==0) d="55"+d; return d; }
   async function loadOrders(){
