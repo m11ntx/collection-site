@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4042,
+    "products": 4051,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,23 +8,23 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3881,
-    "unavailable": 161,
+    "available": 3860,
+    "unavailable": 191,
     "inventoryTracked": 0,
     "withManufacturer": 2812
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1115,
-    "europa": 1704,
+    "brasil": 1122,
+    "europa": 1705,
     "nba": 160,
     "resto-do-mundo": 251,
     "selecoes": 733,
-    "unknown": 42
+    "unknown": 43
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1115,
+    "brasileirao": 1122,
     "bundesliga": 132,
     "eredivisie": 30,
     "la-liga": 429,
@@ -36,9 +36,9 @@
     "saudi-pro-league": 32,
     "scottish-premiership": 23,
     "selecoes": 733,
-    "serie-a": 352,
+    "serie-a": 353,
     "super-lig": 1,
-    "unknown": 243
+    "unknown": 244
   },
   "byRegion": {
     "africa": 18,
@@ -46,13 +46,13 @@
     "asia": 43,
     "europa": 413,
     "minas-gerais": 124,
-    "nordeste": 93,
+    "nordeste": 94,
     "norte": 11,
     "oceania": 2,
-    "rio-de-janeiro": 389,
-    "sao-paulo": 371,
+    "rio-de-janeiro": 390,
+    "sao-paulo": 376,
     "sul": 127,
-    "unknown": 2194
+    "unknown": 2196
   },
   "byClub": {
     "ac-milan": 89,
@@ -78,7 +78,7 @@
     "austin-fc": 2,
     "austria": 1,
     "avai": 1,
-    "bahia": 39,
+    "bahia": 40,
     "barcelona": 171,
     "bayer-leverkusen": 4,
     "bayern-munich": 78,
@@ -133,7 +133,7 @@
     "fc-porto": 9,
     "filipinas": 1,
     "fiorentina": 10,
-    "flamengo": 224,
+    "flamengo": 225,
     "fluminense": 60,
     "fortaleza": 5,
     "franca": 38,
@@ -185,7 +185,7 @@
     "olimpia": 4,
     "orlando-city": 2,
     "pais-de-gales": 2,
-    "palmeiras": 152,
+    "palmeiras": 154,
     "panama": 1,
     "paraguai": 2,
     "paris-saint-germain": 91,
@@ -212,7 +212,7 @@
     "santa-cruz": 9,
     "santiago-wanderers": 2,
     "santos": 59,
-    "sao-paulo": 40,
+    "sao-paulo": 43,
     "seattle-fc": 1,
     "senegal": 2,
     "sheffield-united": 1,
@@ -229,7 +229,7 @@
     "turquia": 2,
     "ucrania": 1,
     "universidad-do-chile": 2,
-    "unknown": 251,
+    "unknown": 253,
     "uruguai": 9,
     "vasco-da-gama": 63,
     "vitoria": 7,
@@ -369,7 +369,7 @@
     "2011/2012": 10,
     "2012": 10,
     "2012/13": 3,
-    "2012/2013": 10,
+    "2012/2013": 11,
     "2013": 2,
     "2013/2014": 14,
     "2014": 10,
@@ -401,8 +401,8 @@
     "2024/25": 18,
     "2025": 24,
     "2025/26": 35,
-    "2026": 48,
-    "2026/27": 26,
+    "2026": 50,
+    "2026/27": 28,
     "2027": 1,
     "21/20": 1,
     "22/23": 2,
@@ -411,7 +411,7 @@
     "24/25": 1518,
     "24/35": 1,
     "25/26": 362,
-    "26/27": 856,
+    "26/27": 858,
     "27/28": 3,
     "57/62": 1,
     "88/89": 1,
@@ -436,23 +436,23 @@
     "99/00": 2,
     "99/01": 1,
     "99/20": 1,
-    "unknown": 250
+    "unknown": 252
   },
   "byCategory": {
-    "current": 480,
+    "current": 486,
     "manga-longa": 246,
     "retro": 784,
-    "unknown": 2532
+    "unknown": 2535
   },
   "byVersion": {
-    "fan": 1807,
-    "player": 449,
-    "unknown": 1786
+    "fan": 1813,
+    "player": 451,
+    "unknown": 1787
   },
   "byGender": {
-    "kids": 264,
-    "men": 2836,
+    "kids": 265,
+    "men": 2843,
     "unknown": 706,
-    "women": 236
+    "women": 237
   }
 }
