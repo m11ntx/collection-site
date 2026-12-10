@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4050,
+    "products": 4053,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,23 +8,23 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3858,
+    "available": 3861,
     "unavailable": 192,
     "inventoryTracked": 0,
     "withManufacturer": 2812
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1121,
+    "brasil": 1123,
     "europa": 1705,
-    "nba": 160,
+    "nba": 161,
     "resto-do-mundo": 251,
     "selecoes": 733,
     "unknown": 43
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1121,
+    "brasileirao": 1123,
     "bundesliga": 132,
     "eredivisie": 30,
     "la-liga": 429,
@@ -38,7 +38,7 @@
     "selecoes": 733,
     "serie-a": 353,
     "super-lig": 1,
-    "unknown": 244
+    "unknown": 245
   },
   "byRegion": {
     "africa": 18,
@@ -46,13 +46,13 @@
     "asia": 43,
     "europa": 413,
     "minas-gerais": 124,
-    "nordeste": 94,
+    "nordeste": 96,
     "norte": 11,
     "oceania": 2,
     "rio-de-janeiro": 390,
     "sao-paulo": 375,
     "sul": 127,
-    "unknown": 2196
+    "unknown": 2197
   },
   "byClub": {
     "ac-milan": 89,
@@ -78,7 +78,7 @@
     "austin-fc": 2,
     "austria": 1,
     "avai": 1,
-    "bahia": 40,
+    "bahia": 42,
     "barcelona": 171,
     "bayer-leverkusen": 4,
     "bayern-munich": 78,
@@ -229,7 +229,7 @@
     "turquia": 2,
     "ucrania": 1,
     "universidad-do-chile": 2,
-    "unknown": 253,
+    "unknown": 254,
     "uruguai": 9,
     "vasco-da-gama": 63,
     "vitoria": 7,
@@ -401,7 +401,7 @@
     "2024/25": 18,
     "2025": 24,
     "2025/26": 35,
-    "2026": 50,
+    "2026": 51,
     "2026/27": 28,
     "2027": 1,
     "21/20": 1,
@@ -411,7 +411,7 @@
     "24/25": 1518,
     "24/35": 1,
     "25/26": 362,
-    "26/27": 857,
+    "26/27": 858,
     "27/28": 3,
     "57/62": 1,
     "88/89": 1,
@@ -436,23 +436,23 @@
     "99/00": 2,
     "99/01": 1,
     "99/20": 1,
-    "unknown": 252
+    "unknown": 253
   },
   "byCategory": {
     "current": 485,
     "manga-longa": 246,
     "retro": 784,
-    "unknown": 2535
+    "unknown": 2538
   },
   "byVersion": {
-    "fan": 1813,
+    "fan": 1815,
     "player": 451,
-    "unknown": 1786
+    "unknown": 1787
   },
   "byGender": {
     "kids": 265,
-    "men": 2842,
-    "unknown": 706,
+    "men": 2844,
+    "unknown": 707,
     "women": 237
   }
 }
