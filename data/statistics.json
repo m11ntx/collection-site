@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4053,
+    "products": 4054,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,14 +8,14 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3861,
+    "available": 3862,
     "unavailable": 192,
     "inventoryTracked": 0,
-    "withManufacturer": 2812
+    "withManufacturer": 2813
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1123,
+    "brasil": 1124,
     "europa": 1705,
     "nba": 161,
     "resto-do-mundo": 251,
@@ -24,7 +24,7 @@
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1123,
+    "brasileirao": 1124,
     "bundesliga": 132,
     "eredivisie": 30,
     "la-liga": 429,
@@ -50,7 +50,7 @@
     "norte": 11,
     "oceania": 2,
     "rio-de-janeiro": 390,
-    "sao-paulo": 375,
+    "sao-paulo": 376,
     "sul": 127,
     "unknown": 2197
   },
@@ -185,7 +185,7 @@
     "olimpia": 4,
     "orlando-city": 2,
     "pais-de-gales": 2,
-    "palmeiras": 153,
+    "palmeiras": 154,
     "panama": 1,
     "paraguai": 2,
     "paris-saint-germain": 91,
@@ -411,7 +411,7 @@
     "24/25": 1518,
     "24/35": 1,
     "25/26": 362,
-    "26/27": 858,
+    "26/27": 859,
     "27/28": 3,
     "57/62": 1,
     "88/89": 1,
@@ -439,19 +439,19 @@
     "unknown": 253
   },
   "byCategory": {
-    "current": 485,
+    "current": 486,
     "manga-longa": 246,
     "retro": 784,
     "unknown": 2538
   },
   "byVersion": {
-    "fan": 1815,
+    "fan": 1816,
     "player": 451,
     "unknown": 1787
   },
   "byGender": {
     "kids": 265,
-    "men": 2844,
+    "men": 2845,
     "unknown": 707,
     "women": 237
   }
