@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4069,
+    "products": 4070,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,10 +8,10 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3877,
+    "available": 3878,
     "unavailable": 192,
     "inventoryTracked": 0,
-    "withManufacturer": 2823
+    "withManufacturer": 2824
   },
   "byCollection": {
     "acessorios": 37,
@@ -19,7 +19,7 @@
     "europa": 1705,
     "nba": 161,
     "resto-do-mundo": 251,
-    "selecoes": 733,
+    "selecoes": 734,
     "unknown": 47
   },
   "byLeague": {
@@ -35,7 +35,7 @@
     "primeira-liga": 38,
     "saudi-pro-league": 32,
     "scottish-premiership": 23,
-    "selecoes": 733,
+    "selecoes": 734,
     "serie-a": 353,
     "super-lig": 1,
     "unknown": 249
@@ -44,7 +44,7 @@
     "africa": 18,
     "americas": 257,
     "asia": 43,
-    "europa": 413,
+    "europa": 414,
     "minas-gerais": 124,
     "nordeste": 96,
     "norte": 11,
@@ -123,7 +123,7 @@
     "eintracht-frankfurt": 2,
     "emirados-arabes-unidos": 1,
     "equador": 6,
-    "escocia": 13,
+    "escocia": 14,
     "espanha": 73,
     "estados-unidos": 4,
     "everton": 33,
@@ -411,7 +411,7 @@
     "24/25": 1518,
     "24/35": 1,
     "25/26": 362,
-    "26/27": 870,
+    "26/27": 871,
     "27/28": 3,
     "57/62": 1,
     "88/89": 1,
@@ -442,16 +442,16 @@
     "current": 501,
     "manga-longa": 246,
     "retro": 784,
-    "unknown": 2538
+    "unknown": 2539
   },
   "byVersion": {
-    "fan": 1824,
+    "fan": 1825,
     "player": 451,
     "unknown": 1794
   },
   "byGender": {
     "kids": 265,
-    "men": 2857,
+    "men": 2858,
     "unknown": 710,
     "women": 237
   }
