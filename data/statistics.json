@@ -1,6 +1,6 @@
 {
   "totals": {
-    "products": 4157,
+    "products": 4158,
     "collections": 6,
     "leagues": 15,
     "regions": 11,
@@ -8,27 +8,27 @@
     "manufacturers": 18
   },
   "products": {
-    "available": 3929,
+    "available": 3930,
     "unavailable": 228,
     "inventoryTracked": 0,
-    "withManufacturer": 2834
+    "withManufacturer": 2835
   },
   "byCollection": {
     "acessorios": 37,
-    "brasil": 1140,
+    "brasil": 1141,
     "europa": 1721,
     "nba": 191,
-    "resto-do-mundo": 251,
+    "resto-do-mundo": 252,
     "selecoes": 763,
-    "unknown": 54
+    "unknown": 53
   },
   "byLeague": {
     "allsvenskan": 1,
-    "brasileirao": 1140,
+    "brasileirao": 1141,
     "bundesliga": 135,
     "eredivisie": 30,
     "la-liga": 429,
-    "libertadores": 124,
+    "libertadores": 125,
     "ligue-1": 118,
     "mls": 94,
     "premier-league": 579,
@@ -38,7 +38,7 @@
     "selecoes": 763,
     "serie-a": 360,
     "super-lig": 1,
-    "unknown": 286
+    "unknown": 285
   },
   "byRegion": {
     "africa": 30,
@@ -49,7 +49,7 @@
     "nordeste": 96,
     "norte": 11,
     "oceania": 2,
-    "rio-de-janeiro": 392,
+    "rio-de-janeiro": 393,
     "sao-paulo": 388,
     "sul": 128,
     "unknown": 2254
@@ -133,7 +133,7 @@
     "fc-porto": 9,
     "filipinas": 1,
     "fiorentina": 10,
-    "flamengo": 226,
+    "flamengo": 227,
     "fluminense": 61,
     "fortaleza": 5,
     "franca": 38,
@@ -439,10 +439,10 @@
     "99/00": 2,
     "99/01": 1,
     "99/20": 1,
-    "unknown": 274
+    "unknown": 275
   },
   "byCategory": {
-    "current": 503,
+    "current": 504,
     "manga-longa": 246,
     "retro": 804,
     "unknown": 2604
@@ -450,11 +450,11 @@
   "byVersion": {
     "fan": 1843,
     "player": 468,
-    "unknown": 1846
+    "unknown": 1847
   },
   "byGender": {
     "kids": 270,
-    "men": 2910,
+    "men": 2911,
     "unknown": 739,
     "women": 238
   }
